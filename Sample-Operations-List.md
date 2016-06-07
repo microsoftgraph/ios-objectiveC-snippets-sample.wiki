@@ -1,4 +1,3 @@
-# Sample operations list#
 
 This wiki page lists all snippet operations used in this sample. Although these calls against the Microsoft Graph service are covered in the project, you can use it as a quick and copy/paste-able reference for tasks in your own sample.
 
